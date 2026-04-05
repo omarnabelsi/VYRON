@@ -117,6 +117,16 @@ where email = 'your-admin-email@example.com';
 
 4. Sign in again and open `/admin`.
 
+## Admin Test Account (Mock Mode)
+
+If Supabase is not configured, the app falls back to mock authentication.
+
+- Email: `omar@vyron.gg`
+- Password: `123123`
+- Role: `admin`
+
+You can use this account to sign in and test the full admin dashboard locally.
+
 ## Notes
 
 - All app images now use `NuxtImg` with:
